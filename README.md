@@ -1,3 +1,5 @@
+> **Consolidated Repository Notice:** `pdf-signature-toolkit` is now maintained inside [**Nuclide CryptoGate Pro**](https://www.nuclide-research.com/ablation/).
+
 # PDF Signature Toolkit
 
 ![](https://komarev.com/ghpvc/?username=Ablation-Tool&color=grey)
